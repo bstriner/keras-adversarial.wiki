@@ -1,4 +1,4 @@
-#Example Generative Adversarial Model
+#Example Generative Adversarial Network
 
 https://github.com/bstriner/keras_adversarial/blob/master/examples/example_gan.py
 
