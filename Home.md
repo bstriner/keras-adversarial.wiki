@@ -8,4 +8,5 @@
 
 ##Examples
 
-* [[Example GAN|Example GAN]]
+* [[Generative Adversarial Network (GAN)|Example GAN]]
+* [[Bi-Directional Generative Adversarial Network (BiGAN)|Example BiGAN]]
